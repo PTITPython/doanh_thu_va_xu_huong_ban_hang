@@ -11,7 +11,7 @@ và vẽ biểu đồ tương tác bằng Plotly trong Jupyter Notebook.
 |---|---|
 | Tên | Sample Sales Data |
 | Nguồn | Kaggle – https://www.kaggle.com/datasets/kyanyoga/sample-sales-data |
-| Thời điểm truy cập | *(nhóm điền ngày tải dữ liệu)* |
+| Thời điểm truy cập | 22/10/2026 |
 | Nội dung | Đơn hàng bán sỉ mô hình sưu tầm (xe hơi, mô tô, máy bay, tàu, xe lửa…) của một công ty cho các cửa hàng ở 19 nước |
 | Thời gian | 06/01/2003 – 31/05/2005 (năm 2005 chỉ có 5 tháng) |
 | Quy mô | 2.823 dòng × 25 cột, file CSV 518 KB. Mỗi dòng là **1 sản phẩm trong 1 đơn hàng** |
